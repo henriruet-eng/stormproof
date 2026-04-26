@@ -20,3 +20,5 @@ This repository contains a Streamlit app backed by local CSV data files.
    `streamlit run app.py --server.address 0.0.0.0 --server.port 8501`
 
 4. Open the app at `http://localhost:8501`.
+
+The checked-in Streamlit config runs the app in headless mode and disables first-run telemetry prompts for local development.
